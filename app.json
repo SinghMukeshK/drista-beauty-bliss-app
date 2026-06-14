@@ -9,14 +9,29 @@
       "android",
       "web"
     ],
+    "icon": "./assets/icon.png",
     "assetBundlePatterns": [
       "**/*"
     ],
+    "android": {
+      "package": "com.drista.beautybliss",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#831843"
+      }
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.drista.beautybliss"
+    },
     "extra": {
       "eas": {
         "projectId": "1d9773db-36cb-46e0-ad80-f13004bfd478"
       }
     },
-    "owner": "mukesh.drista"
+    "owner": "mukesh.drista",
+    "android": {
+      "package": "com.drista.beautybliss"
+    }
   }
 }
