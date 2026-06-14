@@ -35,3 +35,4 @@ Mobile app scaffold for Dulhan Beauty Parlour bookings and service management.
 - Customer details, appointment reminders, and calendar sync
 - Admin/staff user roles for managing appointments
 - Fetching live data from the Dulhan Beauty Parlour backend
+# drista-beauty-bliss-app
