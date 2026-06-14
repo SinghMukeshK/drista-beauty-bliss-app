@@ -1,12 +1,13 @@
 {
   "name": "drista-beauty-bliss-app",
   "slug": "drista-beauty-bliss-app",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "main": "node_modules/expo/AppEntry.js",
   "scripts": {
     "start": "expo start",
     "build:android": "eas build --platform android",
+    "build:local": "eas build --platform android --profile preview --local && adb install -r android/app/build/outputs/apk/preview/app-preview.apk",
     "build:ios": "eas build --platform ios",
     "build:all": "eas build --platform all",
     "submit:android": "eas submit --platform android",
