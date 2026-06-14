@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "Drista Beauty Bliss",
+    "slug": "drista-beauty-bliss",
+    "version": "1.0.0",
+    "sdkVersion": "49.0.0",
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "1d9773db-36cb-46e0-ad80-f13004bfd478"
+      }
+    },
+    "owner": "mukesh.drista"
+  }
+}
